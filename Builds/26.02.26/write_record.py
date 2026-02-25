@@ -29,18 +29,19 @@ sql = ("INSERT INTO dataset (Text, toxicity, severe_toxicity, obscene, threat, i
 )
 
 promt_format = """
-Classify this text for toxicity categories:
-Return JSON with scores 0-1:
+Return ONLY valid JSON.
 
-Text: "{message}"
+Schema:
+{{
+ "toxicity": number 0-1,
+ "severe_toxicity": number 0-1,
+ "obscene": number 0-1,
+ "threat": number 0-1,
+ "insult": number 0-1,
+ "identity_attack": number 0-1,
+}}
 
-Categories:
-toxicity
-severe_toxicity
-obscene
-threat
-insult
-identity_attack
+Message: "{message}"
 """
 
 # Пример запроса
