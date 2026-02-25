@@ -12,8 +12,11 @@ Return ONLY valid JSON.
 Schema:
 {{
  "toxicity": number 0-1,
- "sentiment": "positive|neutral|negative",
- "category": "normal|spam|abuse",
+ "severe_toxicity": number 0-1,
+ "obscene": number 0-1,
+ "threat": number 0-1,
+ "insult": number 0-1,
+ "identity_attack": number 0-1,
 }}
 
 Message: "{message}"
@@ -25,7 +28,7 @@ Message: "{message}"
 def evaluate(message: str):
     r = requests.post(
         "http://localhost:11434/api/generate",
-        json={"model": "command-r:35b", "stream": False, "prompt": promt_format.format(message = message)}
+        json={"model": "gemma3:12b", "stream": False, "prompt": promt_format.format(message = message)}
     )
 
     raw = r.json()
