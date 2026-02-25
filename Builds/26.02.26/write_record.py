@@ -70,7 +70,7 @@ def correct(record):
     return flad
     
 
-error_file = open("./res/errors/err.txt", "w")
+error_file = open("./res/errors/err.txt", "w", encoding="utf-8")
 
 
 def main():
