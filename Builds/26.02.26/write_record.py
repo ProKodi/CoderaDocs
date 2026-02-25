@@ -34,7 +34,6 @@ Return ONLY valid JSON.
 Schema:
 {{
  "toxicity": number 0-1,
- "severe_toxicity": number 0-1,
  "obscene": number 0-1,
  "threat": number 0-1,
  "insult": number 0-1,
