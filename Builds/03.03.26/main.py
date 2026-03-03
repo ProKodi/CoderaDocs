@@ -14,10 +14,10 @@ def main():
 
 
         answer = requests.get(
-            "http://127.0.0.1:8000/answer", 
+            "http://127.0.0.1:5265/answer", 
             params={"mess": text}
         )
-        answer = answer.json()
+        answer = answer.text
         answer = answer["message"]
         
         print("AI:", answer)
