@@ -11,18 +11,11 @@ TODO Для каждого сервиса сделать метод OptionsReloa
 using System.Data;
 using System.Text.Json.Nodes;
 
+
+
 public class Server{
     protected Server(WebApplication app){
         app.MapGet("/answer", GetAnswer);
-      //  app.MapGet("/", TestGet);
-
-        /// Работа с параметрами
-       // app.MapGet("/options", GetOptions);
-      //  app.MapPatch("/options", SetOptions);
-       
-        /*app.Run(async (HttpContext context) => {
-            await context.Response.WriteAsync("Page don't found");
-        });*/
     }
 
     public static async Task GetAnswer(HttpContext mess){
@@ -31,8 +24,6 @@ public class Server{
         foreach(var i in mess.Request.Query){ 
             await response.WriteAsync($"{i.Key}: {i.Value}\n");
         }
-
-            
         Console.WriteLine(mess);
         await response.WriteAsync("Параметры обновлены");
     }
@@ -68,17 +59,25 @@ public class Server{
 
 
 public class Program{
-
+    /// <summary> Инициализация сервисов приложения </summary>
+    private static void InitServises(){
+        Console.WriteLine("Начало инициализации");
+        Lamma.Init();
+        Console.WriteLine("Все сервисы инициализированны");
+    }
 
     public static async Task Main(string[] args){
-        try{
+        InitServises();
+
+        Console.WriteLine(await Lamma.GetAnswer(""));
+        /*try{
 
             Task task_server = Server.Start(args); 
 
             await task_server;
         }
         catch(Exception err){
-        }
+        }*/
 
     }
 }
