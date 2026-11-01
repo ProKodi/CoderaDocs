@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="7" compressed="false">
     <diagram id="overview" name="00 — Общий вид">
-        <mxGraphModel dx="3212" dy="3368" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1530" background="light-dark(#ffffff, #121212)" backgroundImage="{&quot;src&quot;:&quot;data:page/id,ai&quot;}" math="0" shadow="1">
+        <mxGraphModel dx="3827" dy="3368" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1530" background="light-dark(#ffffff, #121212)" backgroundImage="{&quot;src&quot;:&quot;data:page/id,ai&quot;}" math="0" shadow="1">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -224,7 +224,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="users" name="01 — Работа с пользователями">
-        <mxGraphModel dx="4415" dy="6360" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1320" background="light-dark(#ffffff, #121212)" math="0" shadow="1">
+        <mxGraphModel dx="7898" dy="6760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1320" background="light-dark(#ffffff, #121212)" math="0" shadow="1">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -285,12 +285,12 @@
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <object label="Администратор&#xa;системы" id="platform-admin">
+                <object label="Администратор&#xa;платформы" id="platform-admin">
                     <mxCell parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=18;fontColor=#243247;strokeColor=#243247;strokeWidth=1.5;fillColor=#FFFFFF;whiteSpace=wrap;labelWidth=200;spacingTop=8;" vertex="1">
                         <mxGeometry height="90" width="70" x="-252" y="739" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="USR-05 предоставляет право, необходимое для CRS-01 «Создать курс».&#xa;Выдача разрешения показана действием администратора системы — это допущение, поскольку в исходнике ответственный не назван." id="permission">
+                <object label="UW-05 предоставляет право, необходимое для CRS-01 «Создать курс».&#xa;Разрешить пользователю создавать курсы может только администратор платформы. Система проверяет его полномочия перед сохранением разрешения." id="permission">
                     <mxCell parent="1" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
                         <mxGeometry height="120" width="820" x="153" y="841" as="geometry"/>
                     </mxCell>
@@ -346,11 +346,11 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="jkOh5FIF8yLqubK8TAzV-32" parent="1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=20;horizontal=0;horizontalStack=1;" value="UW-01 Зарегистрироваться" vertex="1">
-                    <mxGeometry height="1420" width="2150" x="-160" y="-1490" as="geometry">
+                    <mxGeometry height="1420" width="2150" x="-2210" y="-1480" as="geometry">
                         <mxRectangle height="55" width="32" x="-1564" y="-573" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="jkOh5FIF8yLqubK8TAzV-33" parent="jkOh5FIF8yLqubK8TAzV-32" style="swimlane;startSize=20;" value="Пользователь" vertex="1">
+                <mxCell id="jkOh5FIF8yLqubK8TAzV-33" parent="jkOh5FIF8yLqubK8TAzV-32" style="swimlane;startSize=20;" value="Гость" vertex="1">
                     <mxGeometry height="1420" width="300" x="20" as="geometry"/>
                 </mxCell>
                 <mxCell id="jkOh5FIF8yLqubK8TAzV-53" edge="1" parent="jkOh5FIF8yLqubK8TAzV-33" source="jkOh5FIF8yLqubK8TAzV-38" style="edgeStyle=none;html=1;" target="jkOh5FIF8yLqubK8TAzV-52" value="">
@@ -649,6 +649,525 @@
                             <mxPoint x="1950" y="1335"/>
                         </Array>
                     </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-02" parent="1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=28;horizontal=0;horizontalStack=1;fontSize=18;" value="UW-02 Авторизоваться" vertex="1">
+                    <mxGeometry height="1690" width="1650" x="320" y="-1720" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-user" parent="activity-UW-02" style="swimlane;startSize=30;fontSize=16;" value="Гость" vertex="1">
+                    <mxGeometry height="1690" width="400" x="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-start" parent="activity-UW-02-user" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+                    <mxGeometry height="50" width="50" x="175" y="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-request" parent="activity-UW-02-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Запросить форму&#xa;авторизации" vertex="1">
+                    <mxGeometry height="70" width="300" x="50" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-credentials" parent="activity-UW-02-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Ввести логин / почту и пароль;&#xa;отправить форму" vertex="1">
+                    <mxGeometry height="80" width="300" x="50" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-2fa-user" parent="activity-UW-02-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Подтвердить второй фактор&#xa;настроенным способом" vertex="1">
+                    <mxGeometry height="80" width="300" x="72" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-system" parent="activity-UW-02" style="swimlane;startSize=30;fontSize=16;" value="Система" vertex="1">
+                    <mxGeometry height="1690" width="812" x="428" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-19" edge="1" parent="activity-UW-02-system" source="activity-UW-02-2fa-error" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.003;exitY=0.624;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;" target="activity-UW-02-2fa-request" value="">
+                    <mxGeometry relative="1" x="0.5342" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-368" y="1249.92"/>
+                            <mxPoint x="-368" y="910"/>
+                            <mxPoint x="602" y="910"/>
+                        </Array>
+                        <mxPoint x="222" y="1880" as="sourcePoint"/>
+                        <mxPoint x="822" y="1380" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-02-form" parent="activity-UW-02-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Отобразить форму: логин / почта,&#xa;пароль; переход к восстановлению" vertex="1">
+                    <mxGeometry height="80" width="300" x="452" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-parse" parent="activity-UW-02-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Получить и проверить&#xa;данные формы" vertex="1">
+                    <mxGeometry height="80" width="300" x="442" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-password" parent="activity-UW-02-system" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Проверить пароль&#xa;по сохранённому хешу" vertex="1">
+                    <mxGeometry height="80" width="300" x="452" y="450" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-credentials-valid" parent="activity-UW-02-system" style="rhombus;whiteSpace=wrap;html=0;fontSize=14;" value="Учётная запись найдена&#xa;и пароль верен?" vertex="1">
+                    <mxGeometry height="140" width="320" x="442" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-credentials-error" parent="activity-UW-02-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Сообщить об ошибке&#xa;логина или пароля" vertex="1">
+                    <mxGeometry height="80" width="300" x="72" y="590" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-2fa-enabled" parent="activity-UW-02-system" style="rhombus;whiteSpace=wrap;html=0;fontSize=14;" value="Двухфакторная&#xa;аутентификация включена?" vertex="1">
+                    <mxGeometry height="140" width="320" x="442" y="740" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-2fa-request" parent="activity-UW-02-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Запросить второй фактор&#xa;настроенным способом" vertex="1">
+                    <mxGeometry height="80" width="300" x="452" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-2fa-check" parent="activity-UW-02-system" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Проверить второй фактор&#xa;и срок подтверждения" vertex="1">
+                    <mxGeometry height="80" width="300" x="452" y="1060" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-2fa-valid" parent="activity-UW-02-system" style="rhombus;whiteSpace=wrap;html=0;fontSize=14;" value="Второй фактор подтверждён&#xa;и срок не истёк?" vertex="1">
+                    <mxGeometry height="140" width="320" x="442" y="1170" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-2fa-error" parent="activity-UW-02-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Сообщить об ошибке 2FA&#xa;или истечении срока" vertex="1">
+                    <mxGeometry height="80" width="300" x="22" y="1200" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-1" edge="1" parent="activity-UW-02-system" source="activity-UW-02-session" style="edgeStyle=none;html=1;" target="activity-UW-02-response" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-session" parent="activity-UW-02-system" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Создать авторизованную&#xa;сессию пользователя" vertex="1">
+                    <mxGeometry height="80" width="300" x="452" y="1360" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-3" edge="1" parent="activity-UW-02-system" source="activity-UW-02-response" style="edgeStyle=none;html=1;" target="activity-UW-02-end" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-response" parent="activity-UW-02-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Вернуть данные авторизации&#xa;и интерфейс пользователя" vertex="1">
+                    <mxGeometry height="80" width="300" x="452" y="1480" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-12" edge="1" parent="activity-UW-02-system" source="activity-UW-02-2fa-enabled" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-02-2fa-request" value="[Да]">
+                    <mxGeometry relative="1" x="-0.5" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="612" y="1342" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-20" edge="1" parent="activity-UW-02-system" source="activity-UW-02-2fa-valid" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="activity-UW-02-session" value="[Да]">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="612" y="2122" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-13" edge="1" parent="activity-UW-02-system" source="activity-UW-02-2fa-enabled" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-02-session" value="[Нет]">
+                    <mxGeometry relative="1" x="-0.4179" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="782" y="810"/>
+                            <mxPoint x="782" y="1340"/>
+                            <mxPoint x="602" y="1340"/>
+                        </Array>
+                        <mxPoint x="630.0000000000009" y="2140" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-02-end" parent="activity-UW-02-system" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+                    <mxGeometry height="50" width="50" x="577" y="1600" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-08" edge="1" parent="activity-UW-02-system" source="activity-UW-02-password" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-02-credentials-valid" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-09" edge="1" parent="activity-UW-02-system" source="activity-UW-02-credentials-valid" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="activity-UW-02-credentials-error" value="[Нет]">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-11" edge="1" parent="activity-UW-02-system" source="activity-UW-02-credentials-valid" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-02-2fa-enabled" value="[Да]">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-17" edge="1" parent="activity-UW-02-system" source="activity-UW-02-2fa-check" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-02-2fa-valid" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-18" edge="1" parent="activity-UW-02-system" source="activity-UW-02-2fa-valid" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="activity-UW-02-2fa-error" value="[Нет]">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-db" parent="activity-UW-02" style="swimlane;startSize=30;fontSize=16;" value="БД" vertex="1">
+                    <mxGeometry height="1690" width="410" x="1240" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-account" parent="activity-UW-02-db" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Получить учётную запись,&#xa;хеш пароля и настройки 2FA" vertex="1">
+                    <mxGeometry height="80" width="320" x="70" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-01" edge="1" parent="activity-UW-02" source="activity-UW-02-start" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-02-request" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-02" edge="1" parent="activity-UW-02" source="activity-UW-02-request" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.991;exitY=0.411;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" target="activity-UW-02-form" value="">
+                    <mxGeometry relative="1" x="0.4781" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="520" y="170"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-03" edge="1" parent="activity-UW-02" source="activity-UW-02-form" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.539;entryY=-0.026;entryDx=0;entryDy=0;entryPerimeter=0;" target="activity-UW-02-credentials" value="">
+                    <mxGeometry relative="1" x="-0.4994" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1030" y="250"/>
+                            <mxPoint x="240" y="250"/>
+                        </Array>
+                        <mxPoint x="228" y="402" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-07" edge="1" parent="activity-UW-02" source="activity-UW-02-account" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-02-password" value="">
+                    <mxGeometry relative="1" x="-0.0356" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1470" y="410"/>
+                            <mxPoint x="1030" y="410"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-10" edge="1" parent="activity-UW-02" source="activity-UW-02-credentials-error" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.544;entryY=0.998;entryDx=0;entryDy=0;entryPerimeter=0;" target="activity-UW-02-credentials" value="">
+                    <mxGeometry relative="1" x="0.3195" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="241.19999999999982" y="630"/>
+                            <mxPoint x="240" y="610"/>
+                            <mxPoint x="240" y="570"/>
+                        </Array>
+                        <mxPoint x="210" y="420" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-15" edge="1" parent="activity-UW-02" source="activity-UW-02-2fa-request" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="activity-UW-02-2fa-user" value="">
+                    <mxGeometry relative="1" x="-0.0272" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="950" y="970"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-02-flow-16" edge="1" parent="activity-UW-02" source="activity-UW-02-2fa-user" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-02-2fa-check" value="">
+                    <mxGeometry relative="1" x="0.4819" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="250" y="1040"/>
+                            <mxPoint x="1030" y="1040"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-24" edge="1" parent="activity-UW-02" source="activity-UW-02-parse" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="activity-UW-02-account">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-25" edge="1" parent="activity-UW-02" source="activity-UW-02-credentials" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="activity-UW-02-parse">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1100" y="500" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-03" parent="1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=28;horizontal=0;horizontalStack=1;fontSize=18;" value="UW-03 Восстановить доступ к учётной записи" vertex="1">
+                    <mxGeometry height="1960" width="1650" x="2070" y="-1840" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-01" edge="1" parent="activity-UW-03" source="activity-UW-03-start" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-request" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-07" edge="1" parent="activity-UW-03" source="activity-UW-03-email-valid" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="activity-UW-03-email-error" value="[Нет]">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-09" edge="1" parent="activity-UW-03" source="activity-UW-03-email-valid" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-generate-code" value="[Да]">
+                    <mxGeometry relative="1" x="-0.171" y="-4" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="1435" y="500"/>
+                            <mxPoint x="990" y="500"/>
+                        </Array>
+                        <mxPoint x="1250" y="1060" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-20" edge="1" parent="activity-UW-03" source="activity-UW-03-code" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-load-code" value="">
+                    <mxGeometry relative="1" x="0.7778" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="220" y="940"/>
+                            <mxPoint x="1430" y="940"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-21" edge="1" parent="activity-UW-03" source="activity-UW-03-load-code" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-code-valid" value="">
+                    <mxGeometry relative="1" x="0.0378" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1000" y="1000"/>
+                            <mxPoint x="1000" y="1040"/>
+                        </Array>
+                        <mxPoint x="1250" y="2149.9999999999995" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-25" edge="1" parent="activity-UW-03" source="activity-UW-03-resend-choice" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-resend" value="[Да]">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-26" edge="1" parent="activity-UW-03" source="activity-UW-03-resend-choice" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="activity-UW-03-email-error" value="[Нет]">
+                    <mxGeometry relative="1" x="-0.8937" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="410" y="1190"/>
+                            <mxPoint x="410" y="460"/>
+                            <mxPoint x="990" y="460"/>
+                        </Array>
+                        <mxPoint x="810" y="890" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-29" edge="1" parent="activity-UW-03" source="activity-UW-03-password-form" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-password" value="">
+                    <mxGeometry relative="1" x="-0.4264" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1000" y="1420"/>
+                            <mxPoint x="230" y="1420"/>
+                        </Array>
+                        <mxPoint x="228" y="2742" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-31" edge="1" parent="activity-UW-03" source="activity-UW-03-password" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=1.008;exitY=0.434;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;" target="activity-UW-03-password-check" value="">
+                    <mxGeometry relative="1" x="0.5625" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="990" y="1480"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-34" edge="1" parent="activity-UW-03" source="activity-UW-03-password-error" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-password" value="">
+                    <mxGeometry relative="1" x="-0.7515" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="50" y="1680"/>
+                            <mxPoint x="50" y="1420"/>
+                            <mxPoint x="230" y="1420"/>
+                        </Array>
+                        <mxPoint x="246" y="2760" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-35" edge="1" parent="activity-UW-03" source="activity-UW-03-password-valid" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-hash" value="[Да]">
+                    <mxGeometry relative="1" x="-0.5045" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1435" y="1670"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-6" edge="1" parent="activity-UW-03" source="activity-UW-03-email" style="edgeStyle=none;html=1;entryX=0.486;entryY=-0.003;entryDx=0;entryDy=0;entryPerimeter=0;" target="activity-UW-03-email-valid">
+                    <mxGeometry relative="1" x="-0.3886" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1430.52" y="290"/>
+                        </Array>
+                        <mxPoint x="1850" y="295" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-03-user" parent="activity-UW-03" style="swimlane;startSize=30;fontSize=16;" value="Гость" vertex="1">
+                    <mxGeometry height="1960" width="400" x="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-start" parent="activity-UW-03-user" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+                    <mxGeometry height="50" width="50" x="175" y="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-5" edge="1" parent="activity-UW-03-user" source="activity-UW-03-request" style="edgeStyle=none;html=1;" target="activity-UW-03-email" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-request" parent="activity-UW-03-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Запросить восстановление&#xa;доступа" vertex="1">
+                    <mxGeometry height="80" width="300" x="50" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-email" parent="activity-UW-03-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Ввести адрес логин;&#xa;отправить запрос" vertex="1">
+                    <mxGeometry height="80" width="300" x="50" y="255" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-code" parent="activity-UW-03-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Получить код из письма;&#xa;ввести и отправить его" vertex="1">
+                    <mxGeometry height="80" width="300" x="42" y="830" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-resend-choice" parent="activity-UW-03-user" style="rhombus;whiteSpace=wrap;html=0;fontSize=14;" value="Запросить&#xa;новый код?" vertex="1">
+                    <mxGeometry height="140" width="300" x="52" y="1120" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-resend" parent="activity-UW-03-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Запросить повторную&#xa;отправку кода" vertex="1">
+                    <mxGeometry height="80" width="300" x="50" y="1320" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-password" parent="activity-UW-03-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Ввести новый пароль; отправить" vertex="1">
+                    <mxGeometry height="80" width="300" x="52" y="1450" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-system" parent="activity-UW-03" style="swimlane;startSize=30;fontSize=16;" value="Система" vertex="1">
+                    <mxGeometry height="1960" width="802" x="428" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-23" edge="1" parent="activity-UW-03-system" source="activity-UW-03-code-valid" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="activity-UW-03-code-error" value="[Нет]">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-28" edge="1" parent="activity-UW-03-system" source="activity-UW-03-code-valid" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-password-form" value="[Да]">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-32" edge="1" parent="activity-UW-03-system" source="activity-UW-03-password-check" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-password-valid" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-33" edge="1" parent="activity-UW-03-system" source="activity-UW-03-password-valid" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="activity-UW-03-password-error" value="[Нет]">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-12" edge="1" parent="activity-UW-03-system" source="activity-UW-03-email-error" style="edgeStyle=none;html=1;" target="l-9AikUNrazvNPEbdNwG-11" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-email-error" parent="activity-UW-03-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Отправить на форму регистрации" vertex="1">
+                    <mxGeometry height="80" width="300" x="412" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-generate-code" parent="activity-UW-03-system" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Сформировать одноразовый&#xa;код восстановления" vertex="1">
+                    <mxGeometry height="80" width="300" x="412" y="550" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-send-code" parent="activity-UW-03-system" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Отправить код&#xa;на почту пользователя" vertex="1">
+                    <mxGeometry height="80" width="300" x="412" y="690" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-notification" parent="activity-UW-03-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Показать форму ввода кода" vertex="1">
+                    <mxGeometry height="90" width="340" x="392" y="825" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-code-valid" parent="activity-UW-03-system" style="rhombus;whiteSpace=wrap;html=0;fontSize=14;" value="Код верен, срок не истёк&#xa;и код не использован?" vertex="1">
+                    <mxGeometry height="140" width="320" x="412" y="1023" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-code-error" parent="activity-UW-03-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Сообщить: код неверен&#xa;или срок действия истёк" vertex="1">
+                    <mxGeometry height="80" width="300" x="32" y="1053" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-password-form" parent="activity-UW-03-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Отобразить форму нового&#xa;пароля и его подтверждения" vertex="1">
+                    <mxGeometry height="80" width="300" x="422" y="1270" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-password-check" parent="activity-UW-03-system" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Проверить требования к паролю" vertex="1">
+                    <mxGeometry height="80" width="340" x="392" y="1500" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-password-valid" parent="activity-UW-03-system" style="rhombus;whiteSpace=wrap;html=0;fontSize=14;" value="Пароль допустим?" vertex="1">
+                    <mxGeometry height="140" width="320" x="402" y="1600" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-password-error" parent="activity-UW-03-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Показать ошибки&#xa;нового пароля" vertex="1">
+                    <mxGeometry height="80" width="300" x="52" y="1630" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-15" edge="1" parent="activity-UW-03-system" source="activity-UW-03-success" style="edgeStyle=none;html=1;" target="l-9AikUNrazvNPEbdNwG-14" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-success" parent="activity-UW-03-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="авторизировать пользователя" vertex="1">
+                    <mxGeometry height="80" width="300" x="372" y="1835" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-16" edge="1" parent="activity-UW-03-system" source="activity-UW-03-send-code" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="activity-UW-03-notification" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="722" y="1642" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-11" parent="activity-UW-03-system" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+                    <mxGeometry height="50" width="50" x="222" y="365" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-14" parent="activity-UW-03-system" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+                    <mxGeometry height="50" width="50" x="242" y="1850" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-db" parent="activity-UW-03" style="swimlane;startSize=30;fontSize=16;" value="БД" vertex="1">
+                    <mxGeometry height="1960" width="420" x="1230" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-store-code" parent="activity-UW-03-db" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Сохранить хеш кода и срок;&#xa;связать с учётной записью;&#xa;погасить прежний код" vertex="1">
+                    <mxGeometry height="90" width="330" x="40" y="610" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-load-code" parent="activity-UW-03-db" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Получить данные&#xa;кода восстановления" vertex="1">
+                    <mxGeometry height="80" width="240" x="80" y="960" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-save" parent="activity-UW-03-db" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Сохранить хеш нового пароля;&#xa;погасить код восстановления;&#xa;завершить прежние сессии" vertex="1">
+                    <mxGeometry height="90" width="330" x="40" y="1830" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-email-valid" parent="activity-UW-03-db" style="rhombus;whiteSpace=wrap;html=0;fontSize=14;" value="Пользователь с данным логином&#xa;существует?" vertex="1">
+                    <mxGeometry height="140" width="320" x="45" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-9" edge="1" parent="activity-UW-03-db" source="activity-UW-03-hash" style="edgeStyle=none;html=1;" target="activity-UW-03-save" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-03-hash" parent="activity-UW-03-db" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Сформировать хеш&#xa;нового пароля" vertex="1">
+                    <mxGeometry height="80" width="300" x="55" y="1720" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-16" edge="1" parent="activity-UW-03" source="activity-UW-03-generate-code" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-store-code">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1435" y="590"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-18" edge="1" parent="activity-UW-03" source="activity-UW-03-store-code" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-send-code">
+                    <mxGeometry relative="1" x="-0.04" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="990" y="660"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-20" edge="1" parent="activity-UW-03" source="activity-UW-03-notification" style="edgeStyle=none;html=1;" target="activity-UW-03-code">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-21" edge="1" parent="activity-UW-03" source="activity-UW-03-code-error" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-03-resend-choice">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="230" y="1093"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-23" edge="1" parent="activity-UW-03" source="activity-UW-03-save" style="edgeStyle=none;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="activity-UW-03-success">
+                    <mxGeometry relative="1" x="0.0227" as="geometry">
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-03-flow-27" edge="1" parent="activity-UW-03" source="activity-UW-03-resend" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="activity-UW-03-generate-code" value="">
+                    <mxGeometry relative="1" x="-0.291" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="800" y="1360"/>
+                            <mxPoint x="790" y="500"/>
+                            <mxPoint x="990" y="500"/>
+                        </Array>
+                        <mxPoint x="280" y="1400" as="sourcePoint"/>
+                        <mxPoint x="1100" y="540" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-04" parent="1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=28;horizontal=0;horizontalStack=1;fontSize=18;" value="UW-04 Выйти из системы" vertex="1">
+                    <mxGeometry height="440" width="820" x="1029" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-04-user" parent="activity-UW-04" style="swimlane;startSize=30;fontSize=16;" value="Пользователь" vertex="1">
+                    <mxGeometry height="440" width="400" x="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-04-start" parent="activity-UW-04-user" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+                    <mxGeometry height="50" width="50" x="175" y="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-04-request" parent="activity-UW-04-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Выбрать действие&#xa;«Выйти из системы»" vertex="1">
+                    <mxGeometry height="80" width="300" x="50" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-04-system" parent="activity-UW-04" style="swimlane;startSize=30;fontSize=16;" value="Система" vertex="1">
+                    <mxGeometry height="440" width="392" x="428" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-04-clear" parent="activity-UW-04-system" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Очистить данные авторизации&#xa;клиента (cookie / токен)" vertex="1">
+                    <mxGeometry height="80" width="340" x="32" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-27" edge="1" parent="activity-UW-04-system" source="activity-UW-04-guest-interface" style="edgeStyle=none;html=1;" target="l-9AikUNrazvNPEbdNwG-26" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-04-guest-interface" parent="activity-UW-04-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Отобразить гостевой интерфейс&#xa;и возможность авторизации" vertex="1">
+                    <mxGeometry height="80" width="340" x="32" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-26" parent="activity-UW-04-system" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+                    <mxGeometry height="50" width="50" x="177" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-04-flow-01" edge="1" parent="activity-UW-04" source="activity-UW-04-start" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-04-request" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-04-flow-02" edge="1" parent="activity-UW-04" source="activity-UW-04-request" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="activity-UW-04-clear" value="">
+                    <mxGeometry relative="1" x="-0.0606" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="1250" y="290" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-04-flow-09" edge="1" parent="activity-UW-04" source="activity-UW-04-clear" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-04-guest-interface" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05" parent="1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=28;horizontal=0;horizontalStack=1;fontSize=18;" value="UW-05 Разрешить пользователю создавать курсы" vertex="1">
+                    <mxGeometry height="561" width="1220" x="2080" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-user" parent="activity-UW-05" style="swimlane;startSize=30;fontSize=16;" value="Администратор платформы" vertex="1">
+                    <mxGeometry height="561" width="400" x="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-start" parent="activity-UW-05-user" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+                    <mxGeometry height="50" width="50" x="175" y="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-request" parent="activity-UW-05-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Открыть управление&#xa;пользователями" vertex="1">
+                    <mxGeometry height="80" width="300" x="50" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-select" parent="activity-UW-05-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Выбрать пользователя" vertex="1">
+                    <mxGeometry height="80" width="300" x="50" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-grant-request" parent="activity-UW-05-user" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Назначить/отозвать &#xa;разрешение создавать курсы" vertex="1">
+                    <mxGeometry height="80" width="300" x="50" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-system" parent="activity-UW-05" style="swimlane;startSize=30;fontSize=16;" value="Система" vertex="1">
+                    <mxGeometry height="561" width="372" x="428" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-form" parent="activity-UW-05-system" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="Отобразить список&#xa;пользователей платформы" vertex="1">
+                    <mxGeometry height="80" width="300" x="52" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-db" parent="activity-UW-05" style="swimlane;startSize=30;fontSize=16;" value="БД" vertex="1">
+                    <mxGeometry height="561" width="420" x="800" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-33" edge="1" parent="activity-UW-05-db" source="l-9AikUNrazvNPEbdNwG-29" style="edgeStyle=none;html=1;" target="activity-UW-05-end" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-29" parent="activity-UW-05-db" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=0;fontSize=14;" value="обновить пользователю&#xa;разрешение создавать курсы" vertex="1">
+                    <mxGeometry height="80" width="330" x="30" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-end" parent="activity-UW-05-db" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+                    <mxGeometry height="50" width="50" x="170" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-flow-01" edge="1" parent="activity-UW-05" source="activity-UW-05-start" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-05-request" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="activity-UW-05-flow-02" edge="1" parent="activity-UW-05" source="activity-UW-05-request" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="activity-UW-05-form" value="">
+                    <mxGeometry relative="1" x="-0.1925" as="geometry">
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="activity-UW-05-flow-05" edge="1" parent="activity-UW-05" source="activity-UW-05-select" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-05-grant-request" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-28" edge="1" parent="activity-UW-05" source="activity-UW-05-form" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-UW-05-select">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="630" y="250"/>
+                            <mxPoint x="228" y="250"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="l-9AikUNrazvNPEbdNwG-30" edge="1" parent="activity-UW-05" source="activity-UW-05-grant-request" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="l-9AikUNrazvNPEbdNwG-29">
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
