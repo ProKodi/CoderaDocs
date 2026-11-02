@@ -351,7 +351,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="jkOh5FIF8yLqubK8TAzV-32" parent="1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=20;horizontal=0;horizontalStack=1;" value="UW-01 Зарегистрироваться" vertex="1">
-          <mxGeometry height="1420" width="2150" x="-2210" y="-1480" as="geometry">
+          <mxGeometry height="1420" width="2150" x="-1890" y="-1470" as="geometry">
             <mxRectangle height="55" width="32" x="-1564" y="-573" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -1573,7 +1573,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="courses" name="02 — Курсы, роли, предложения">
-    <mxGraphModel dx="11474" dy="11695" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="3039" dy="2685" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -4270,7 +4270,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="learning" name="03 — УчМ, УчР и код">
-    <mxGraphModel dx="10996" dy="11281" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="3039" dy="2685" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6933,7 +6933,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="chat" name="04 — Чат">
-    <mxGraphModel dx="10150" dy="10148" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1360" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="3039" dy="2685" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1360" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -8167,7 +8167,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="localization" name="05 — Локализация">
-    <mxGraphModel dx="10150" dy="10088" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1300" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="3039" dy="2685" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1300" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
