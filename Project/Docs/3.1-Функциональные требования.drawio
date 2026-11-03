@@ -1572,7 +1572,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="courses" name="02 — Курсы, роли, предложения">
+  <diagram id="courses" name="02 — Работа с курсами">
     <mxGraphModel dx="3039" dy="2685" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -1587,12 +1587,12 @@
             <mxGeometry height="700" width="500" x="40" y="60" as="geometry" />
           </mxCell>
         </object>
-        <object label="CRS-01&#xa;Создать курс" requirement="CRS-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 1" id="CRS-01">
+        <object label="-- CRS-01&#xa;Создать курс" requirement="CRS-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 1" id="CRS-01">
           <mxCell parent="course-main" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
             <mxGeometry height="100" width="380" x="60" y="60" as="geometry" />
           </mxCell>
         </object>
-        <object label="CRS-02&#xa;Удалить курс" requirement="CRS-02" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 2" id="CRS-02">
+        <object label="-- CRS-02&#xa;Удалить курс" requirement="CRS-02" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 2" id="CRS-02">
           <mxCell parent="course-main" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
             <mxGeometry height="100" width="380" x="60" y="190" as="geometry" />
           </mxCell>
@@ -1612,7 +1612,7 @@
             <mxGeometry height="100" width="380" x="60" y="580" as="geometry" />
           </mxCell>
         </object>
-        <object label="2.2  Роли участников" id="course-roles">
+        <object label="-- 2.2  Роли участников" id="course-roles">
           <mxCell parent="system" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
             <mxGeometry height="700" width="500" x="660" y="60" as="geometry" />
           </mxCell>
@@ -1642,7 +1642,7 @@
             <mxGeometry height="100" width="380" x="60" y="580" as="geometry" />
           </mxCell>
         </object>
-        <object label="2.3  Предложения по улучшению" id="course-proposals">
+        <object label="-- 2.3  Предложения по улучшению" id="course-proposals">
           <mxCell parent="system" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
             <mxGeometry height="425" width="1120" x="40" y="800" as="geometry" />
           </mxCell>
@@ -4265,6 +4265,546 @@
         </mxCell>
         <mxCell id="activity-IMP-05-flow-017" edge="1" parent="activity-IMP-05" source="activity-IMP-05-result" style="edgeStyle=none;html=0;endArrow=classic;endFill=1;rounded=0;jumpStyle=arc;jumpSize=8;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="activity-IMP-05-end" value="">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="Работа с курсами во внешней среде (CIS)" id="vZehoSPUt1lGc-eaNUtr-19">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#243247;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#243247;align=left;verticalAlign=top;spacingLeft=20;spacingTop=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
+            <mxGeometry height="1340" width="1150" x="200" y="-3440" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Работа c курсами (CIS_CW)" id="vZehoSPUt1lGc-eaNUtr-20">
+          <mxCell parent="vZehoSPUt1lGc-eaNUtr-19" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
+            <mxGeometry height="610" width="1090" x="40" y="70" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="CRS-02&#xa;Принять приглашение на курс" requirement="CRS-02" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 2" id="vZehoSPUt1lGc-eaNUtr-25">
+          <mxCell parent="vZehoSPUt1lGc-eaNUtr-20" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="30" y="230" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="CW_OC-01&#xa;Создать курс" requirement="CRS-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 1" id="vZehoSPUt1lGc-eaNUtr-26">
+          <mxCell parent="vZehoSPUt1lGc-eaNUtr-20" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="30" y="80" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="CRS-05&#xa;Найти определеный курс" requirement="CRS-05" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 5" id="1tMP4h9LUWrBDJNT8JtH-3">
+          <mxCell parent="vZehoSPUt1lGc-eaNUtr-20" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="30" y="360" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-23" edge="1" parent="vZehoSPUt1lGc-eaNUtr-20" source="1tMP4h9LUWrBDJNT8JtH-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="vZehoSPUt1lGc-eaNUtr-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="После создания курса пользователь становится владельцем курса&#xa;Во внешней системе он пользователь, в курсе - владелец" id="1tMP4h9LUWrBDJNT8JtH-22">
+          <mxCell parent="vZehoSPUt1lGc-eaNUtr-20" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
+            <mxGeometry height="70" width="550" x="480" y="95" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-25" edge="1" parent="vZehoSPUt1lGc-eaNUtr-20" source="1tMP4h9LUWrBDJNT8JtH-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="vZehoSPUt1lGc-eaNUtr-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="После принятия приглашения пользователь становится обычным участником курса&#xa;Во внешней системе он обычный пользователь, в курсе - участник" id="1tMP4h9LUWrBDJNT8JtH-24">
+          <mxCell parent="vZehoSPUt1lGc-eaNUtr-20" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
+            <mxGeometry height="70" width="590" x="480" y="245" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-27" edge="1" parent="vZehoSPUt1lGc-eaNUtr-20" source="1tMP4h9LUWrBDJNT8JtH-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1tMP4h9LUWrBDJNT8JtH-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="Пользователь в паоиске может найти только публичные курсы, админ - любые&#xa;Поис возможен по названию и по тегам" id="1tMP4h9LUWrBDJNT8JtH-26">
+          <mxCell parent="vZehoSPUt1lGc-eaNUtr-20" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
+            <mxGeometry height="70" width="450" x="480" y="375" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="CRS-05&#xa;Получить список курсов" requirement="CRS-05" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 5" id="1tMP4h9LUWrBDJNT8JtH-46">
+          <mxCell parent="vZehoSPUt1lGc-eaNUtr-20" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="30" y="490" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-49" edge="1" parent="vZehoSPUt1lGc-eaNUtr-20" source="1tMP4h9LUWrBDJNT8JtH-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="Пользователь должен получить список курсов в которых он имеет роль (он в них должен состоять)" id="1tMP4h9LUWrBDJNT8JtH-48">
+          <mxCell parent="vZehoSPUt1lGc-eaNUtr-20" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
+            <mxGeometry height="70" width="600" x="470" y="505" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Работа с платформой" id="1tJIw6-FxHWmsljzK6gX-30">
+          <mxCell parent="vZehoSPUt1lGc-eaNUtr-19" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
+            <mxGeometry height="295" width="1090" x="40" y="710" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="CW_OC-01&#xa;Добавление яп" requirement="CRS-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 1" id="1tJIw6-FxHWmsljzK6gX-43">
+          <mxCell parent="1tJIw6-FxHWmsljzK6gX-30" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="30" y="60" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-1" edge="1" parent="1" source="vZehoSPUt1lGc-eaNUtr-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="vZehoSPUt1lGc-eaNUtr-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="-3205" />
+              <mxPoint x="160" y="-3240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-2" edge="1" parent="1" source="vZehoSPUt1lGc-eaNUtr-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="vZehoSPUt1lGc-eaNUtr-25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="-3205" />
+              <mxPoint x="160" y="-3090" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-4" edge="1" parent="1" source="vZehoSPUt1lGc-eaNUtr-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="-3205" />
+              <mxPoint x="160" y="-2960" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-47" edge="1" parent="1" source="vZehoSPUt1lGc-eaNUtr-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-46">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="-3205" />
+              <mxPoint x="160" y="-2830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <object label="Пользователь" id="vZehoSPUt1lGc-eaNUtr-30">
+          <mxCell parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=18;fontColor=#243247;strokeColor=#243247;strokeWidth=1.5;fillColor=#FFFFFF;whiteSpace=wrap;labelWidth=200;spacingTop=8;" vertex="1">
+            <mxGeometry height="90" width="70" x="43.36999999999989" y="-3250" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-44" edge="1" parent="1" source="vZehoSPUt1lGc-eaNUtr-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1tJIw6-FxHWmsljzK6gX-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="Администратор&#xa;системы" id="vZehoSPUt1lGc-eaNUtr-31">
+          <mxCell parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=18;fontColor=#243247;strokeColor=#243247;strokeWidth=1.5;fillColor=#FFFFFF;whiteSpace=wrap;labelWidth=200;spacingTop=8;" vertex="1">
+            <mxGeometry height="90" width="70" x="43.36999999999989" y="-2720" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="vZehoSPUt1lGc-eaNUtr-32" edge="1" parent="1" source="vZehoSPUt1lGc-eaNUtr-31" style="edgeStyle=none;html=1;fontSize=18;" target="vZehoSPUt1lGc-eaNUtr-30">
+          <mxGeometry relative="1" x="0.2154" as="geometry">
+            <Array as="points">
+              <mxPoint x="78.36999999999989" y="-3109.04" />
+              <mxPoint x="11.730000000000018" y="-3109.04" />
+              <mxPoint x="10" y="-3205.9700000000003" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-28" edge="1" parent="1" source="vZehoSPUt1lGc-eaNUtr-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="vZehoSPUt1lGc-eaNUtr-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="Данная система применима только для внешней среды&#xa;Внутри курса применять ее не допустимо" id="vZehoSPUt1lGc-eaNUtr-44">
+          <mxCell parent="1" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
+            <mxGeometry height="106" width="410" x="570" y="-2026" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Работа с курсами внутри курса (CIC)" id="1tMP4h9LUWrBDJNT8JtH-5">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#243247;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#243247;align=left;verticalAlign=top;spacingLeft=20;spacingTop=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
+            <mxGeometry height="3480" width="1412" x="2030" y="-4250" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Управление курсом (CIC_M)" id="1tMP4h9LUWrBDJNT8JtH-28">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-5" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
+            <mxGeometry height="510" width="1298" x="32" y="70" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="CW_OC-01&#xa;Удалить курс" requirement="CRS-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 1" id="1tMP4h9LUWrBDJNT8JtH-38">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-28" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="80" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="CW_OC-01&#xa;Сделать курс публичным/приватным" requirement="CRS-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 1" id="1tMP4h9LUWrBDJNT8JtH-41">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-28" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="220" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="CW_OC-01&#xa;Изменить теги курса" requirement="CRS-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 1" id="1tMP4h9LUWrBDJNT8JtH-42">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-28" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="360" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-45" edge="1" parent="1tMP4h9LUWrBDJNT8JtH-28" source="1tMP4h9LUWrBDJNT8JtH-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="После удаления, пользователь теряет все свои роль которые были в курсе" id="1tMP4h9LUWrBDJNT8JtH-44">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-28" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
+            <mxGeometry height="70" width="550" x="500" y="95" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-52" edge="1" parent="1tMP4h9LUWrBDJNT8JtH-28" source="1tMP4h9LUWrBDJNT8JtH-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1tMP4h9LUWrBDJNT8JtH-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="Если курс сделать публичным, он будет отображатся в системе, если приватным - доступ к курсу иметь будут только участники и админы" id="1tMP4h9LUWrBDJNT8JtH-51">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-28" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
+            <mxGeometry height="70" width="550" x="500" y="235" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Работа с ролями (CIC_R)" id="1tMP4h9LUWrBDJNT8JtH-55">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-5" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
+            <mxGeometry height="700" width="500" x="32" y="620" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="ROL-01&#xa;Передать права&#xa;владельца курса" requirement="ROL-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.1" id="1tMP4h9LUWrBDJNT8JtH-56">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-55" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="ROL-02&#xa;Назначить/снять администратором&#xa;курса" requirement="ROL-02" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.2" id="1tMP4h9LUWrBDJNT8JtH-57">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-55" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="190" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="ROL-03&#xa;Назначить/снять редактором" requirement="ROL-03" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.3" id="1tMP4h9LUWrBDJNT8JtH-58">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-55" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="320" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="ROL-04&#xa;Назначить/снять преподавателем" requirement="ROL-04" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.4" id="1tMP4h9LUWrBDJNT8JtH-59">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-55" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="450" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="ROL-05&#xa;Назначить/снять учеником&#xa;(роль по умолчанию)" requirement="ROL-05" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.5" id="1tMP4h9LUWrBDJNT8JtH-60">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-55" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="580" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Работа с учебным материалом (CIC_SB)" id="eSASMtZgDUih_mS9I3Ub-43">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-5" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
+            <mxGeometry height="295" width="500" x="32" y="1340" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="MAT-01&#xa;Создать/Удалить/Изменить учебный материал" requirement="MAT-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 6.1" id="eSASMtZgDUih_mS9I3Ub-44">
+          <mxCell parent="eSASMtZgDUih_mS9I3Ub-43" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="50" y="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="MAT-04&#xa;Просмотреть&#xa;учебный материал" requirement="MAT-04" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 6.4" id="eSASMtZgDUih_mS9I3Ub-47">
+          <mxCell parent="eSASMtZgDUih_mS9I3Ub-43" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="50" y="170" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Работа с учебными работами (УчР)" id="1tJIw6-FxHWmsljzK6gX-2">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-5" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
+            <mxGeometry height="440" width="500" x="40" y="1680" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="WRK-01&#xa;Создать/Удалить/Изменить учебную работу" requirement="WRK-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 7.1" id="1tJIw6-FxHWmsljzK6gX-3">
+          <mxCell parent="1tJIw6-FxHWmsljzK6gX-2" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="WRK-04&#xa;Просмотреть&#xa;учебную работу" requirement="WRK-04" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 7.4" id="1tJIw6-FxHWmsljzK6gX-6">
+          <mxCell parent="1tJIw6-FxHWmsljzK6gX-2" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="320" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="WRK-05&#xa;Проверить и оценить&#xa;учебную работу" requirement="WRK-05" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 7.5" id="1tJIw6-FxHWmsljzK6gX-7">
+          <mxCell parent="1tJIw6-FxHWmsljzK6gX-2" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="60" y="190" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Работа с кодовыми заданиями" id="1tJIw6-FxHWmsljzK6gX-12">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-5" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
+            <mxGeometry height="700" width="1120" x="40" y="2160" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="COD-01&#xa;Отправить код на проверку" requirement="COD-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 8.1" id="1tJIw6-FxHWmsljzK6gX-13">
+          <mxCell parent="1tJIw6-FxHWmsljzK6gX-12" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="28" y="50" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="COD-05&#xa;Получить трассировку кода" requirement="COD-05" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 8.5" id="1tJIw6-FxHWmsljzK6gX-14">
+          <mxCell parent="1tJIw6-FxHWmsljzK6gX-12" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="28" y="170" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="COD-02&#xa;Указать список языков&#xa;программирования" requirement="COD-02" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 8.2" id="1tJIw6-FxHWmsljzK6gX-15">
+          <mxCell parent="1tJIw6-FxHWmsljzK6gX-12" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="28" y="290" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="COD-03&#xa;Добавить тесты" requirement="COD-03" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 8.3" id="1tJIw6-FxHWmsljzK6gX-16">
+          <mxCell parent="1tJIw6-FxHWmsljzK6gX-12" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="28" y="410" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="COD-04&#xa;Добавить окружение для тестов" requirement="COD-04" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 8.4" id="1tJIw6-FxHWmsljzK6gX-17">
+          <mxCell parent="1tJIw6-FxHWmsljzK6gX-12" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="28" y="530" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-19" edge="1" parent="1tJIw6-FxHWmsljzK6gX-12" source="1tJIw6-FxHWmsljzK6gX-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1tJIw6-FxHWmsljzK6gX-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="Тут можно будет добавить модули/фреймворки для работы тестируемого кода" id="1tJIw6-FxHWmsljzK6gX-18">
+          <mxCell parent="1tJIw6-FxHWmsljzK6gX-12" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
+            <mxGeometry height="70" width="550" x="468" y="545" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="2.3  Предложения по улучшению курсов" id="KfRg6l_LH-VRfGdcrhsf-1">
+          <mxCell parent="1tMP4h9LUWrBDJNT8JtH-5" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
+            <mxGeometry height="490" width="530" x="40" y="2890" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="IMP-01&#xa;Создать предложение" requirement="IMP-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 10.1" id="KfRg6l_LH-VRfGdcrhsf-2">
+          <mxCell parent="KfRg6l_LH-VRfGdcrhsf-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="30" y="50" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="IMP-03&#xa;Удалить предложение" requirement="IMP-03" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 10.3" id="KfRg6l_LH-VRfGdcrhsf-4">
+          <mxCell parent="KfRg6l_LH-VRfGdcrhsf-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="40" y="160" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="IMP-04&#xa;Проголосовать&#xa;за предложение" requirement="IMP-04" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 10.4" id="KfRg6l_LH-VRfGdcrhsf-5">
+          <mxCell parent="KfRg6l_LH-VRfGdcrhsf-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="40" y="270" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="IMP-05&#xa;Одобрить или отклонить&#xa;предложение" requirement="IMP-05" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 10.5" id="KfRg6l_LH-VRfGdcrhsf-6">
+          <mxCell parent="KfRg6l_LH-VRfGdcrhsf-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
+            <mxGeometry height="100" width="380" x="40" y="380" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-43" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1tMP4h9LUWrBDJNT8JtH-38">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1870" y="-3130" />
+              <mxPoint x="1870" y="-4050" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-50" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-41">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1870" y="-3130" />
+              <mxPoint x="1870" y="-3910" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-61" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-56">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1870" y="-3130" />
+              <mxPoint x="1870" y="-3520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-63" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-57">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1870" y="-3130" />
+              <mxPoint x="1870" y="-3390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <object label="Владелец курса" id="1tMP4h9LUWrBDJNT8JtH-10">
+          <mxCell parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=15;fontColor=#243247;strokeColor=#243247;strokeWidth=1.5;fillColor=#FFFFFF;whiteSpace=wrap;labelWidth=200;spacingTop=8;" vertex="1">
+            <mxGeometry height="100" width="80" x="1550" y="-3180" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-8" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tJIw6-FxHWmsljzK6gX-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="-2570" />
+              <mxPoint x="1830" y="-2460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-9" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="eSASMtZgDUih_mS9I3Ub-44">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="-2570" />
+              <mxPoint x="1830" y="-2800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-25" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tJIw6-FxHWmsljzK6gX-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="-2570" />
+              <mxPoint x="1830" y="-1750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-26" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tJIw6-FxHWmsljzK6gX-16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="-2570" />
+              <mxPoint x="1830" y="-1630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-27" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tJIw6-FxHWmsljzK6gX-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="-2570" />
+              <mxPoint x="1830" y="-1510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <object label="Редактор" id="1tMP4h9LUWrBDJNT8JtH-11">
+          <mxCell parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=15;fontColor=#243247;strokeColor=#243247;strokeWidth=1.5;fillColor=#FFFFFF;whiteSpace=wrap;labelWidth=200;spacingTop=8;" vertex="1">
+            <mxGeometry height="100" width="80" x="1550" y="-2620" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-10" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tJIw6-FxHWmsljzK6gX-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1750" y="-2770" />
+              <mxPoint x="1750" y="-2330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <object label="Преподаватель" id="1tMP4h9LUWrBDJNT8JtH-12">
+          <mxCell parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=15;fontColor=#243247;strokeColor=#243247;strokeWidth=1.5;fillColor=#FFFFFF;whiteSpace=wrap;labelWidth=200;spacingTop=8;" vertex="1">
+            <mxGeometry height="100" width="80" x="1550" y="-2820" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="eSASMtZgDUih_mS9I3Ub-51" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="eSASMtZgDUih_mS9I3Ub-47">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1670" y="-2370" />
+              <mxPoint x="1670" y="-2690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-11" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tJIw6-FxHWmsljzK6gX-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1670" y="-2370" />
+              <mxPoint x="1670" y="-2200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-20" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tJIw6-FxHWmsljzK6gX-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1670" y="-2370" />
+              <mxPoint x="1670" y="-1990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tJIw6-FxHWmsljzK6gX-21" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tJIw6-FxHWmsljzK6gX-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1670" y="-2370" />
+              <mxPoint x="1670" y="-1870" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KfRg6l_LH-VRfGdcrhsf-7" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="KfRg6l_LH-VRfGdcrhsf-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1670" y="-2370" />
+              <mxPoint x="1670" y="-1260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KfRg6l_LH-VRfGdcrhsf-8" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="KfRg6l_LH-VRfGdcrhsf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1670" y="-2370" />
+              <mxPoint x="1670" y="-1150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KfRg6l_LH-VRfGdcrhsf-9" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="KfRg6l_LH-VRfGdcrhsf-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1670" y="-2370" />
+              <mxPoint x="1670" y="-1040" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <object label="Участник курса" id="1tMP4h9LUWrBDJNT8JtH-14">
+          <mxCell parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=15;fontColor=#243247;strokeColor=#243247;strokeWidth=1.5;fillColor=#FFFFFF;whiteSpace=wrap;labelWidth=200;spacingTop=8;" vertex="1">
+            <mxGeometry height="100" width="80" x="1550" y="-2420" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-54" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-42">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1950" y="-2930" />
+              <mxPoint x="1950" y="-3770" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-64" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-58">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1950" y="-2930" />
+              <mxPoint x="1950" y="-3260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-65" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-59">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1950" y="-2930" />
+              <mxPoint x="1950" y="-3130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-66" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1tMP4h9LUWrBDJNT8JtH-60">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1950" y="-2930" />
+              <mxPoint x="1950" y="-3000" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KfRg6l_LH-VRfGdcrhsf-10" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="KfRg6l_LH-VRfGdcrhsf-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1950" y="-2930" />
+              <mxPoint x="1950" y="-930" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <object label="Администратор курса" id="1tMP4h9LUWrBDJNT8JtH-15">
+          <mxCell parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=15;fontColor=#243247;strokeColor=#243247;strokeWidth=1.5;fillColor=#FFFFFF;whiteSpace=wrap;labelWidth=200;spacingTop=8;" vertex="1">
+            <mxGeometry height="100" width="80" x="1550" y="-2980" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-16" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;" target="1tMP4h9LUWrBDJNT8JtH-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1590" y="-2470" />
+              <mxPoint x="1510" y="-2470" />
+              <mxPoint x="1510" y="-2586.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-17" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="1tMP4h9LUWrBDJNT8JtH-12">
+          <mxGeometry relative="1" x="0.0983" as="geometry">
+            <Array as="points">
+              <mxPoint x="1590" y="-2640" />
+              <mxPoint x="1510" y="-2640" />
+              <mxPoint x="1510" y="-2786.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-18" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;" target="1tMP4h9LUWrBDJNT8JtH-15">
+          <mxGeometry relative="1" x="-0.0016" as="geometry">
+            <Array as="points">
+              <mxPoint x="1590" y="-2830" />
+              <mxPoint x="1510" y="-2830" />
+              <mxPoint x="1510" y="-2946.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1tMP4h9LUWrBDJNT8JtH-19" edge="1" parent="1" source="1tMP4h9LUWrBDJNT8JtH-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;" target="1tMP4h9LUWrBDJNT8JtH-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1590" y="-3030" />
+              <mxPoint x="1510" y="-3030" />
+              <mxPoint x="1510" y="-3146.7" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
