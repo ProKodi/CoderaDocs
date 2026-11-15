@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="7" compressed="false">
     <diagram id="overview" name="00 — Общий вид">
-        <mxGraphModel dx="2135" dy="2285" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1530" background="#FFFFFF" math="0" shadow="1">
+        <mxGraphModel dx="1714" dy="3007" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1530" background="#FFFFFF" math="0" shadow="1">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -161,8 +161,8 @@
             </root>
         </mxGraphModel>
     </diagram>
-    <diagram id="users" name="01 — Пользователи">
-        <mxGraphModel dx="1927" dy="1904" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1320" background="#FFFFFF" math="0" shadow="0">
+    <diagram id="users" name="+01 — Пользователи">
+        <mxGraphModel dx="1714" dy="3007" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1320" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -285,7 +285,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="courses" name="02 — Курсы, роли, предложения">
-        <mxGraphModel dx="2135" dy="2285" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1888" dy="3312" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -299,12 +299,12 @@
                         <mxGeometry height="700" width="500" x="40" y="60" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="CRS-01&#xa;Создать курс" requirement="CRS-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 1" id="CRS-01">
+                <object label="+CRS-01&#xa;Создать курс" requirement="CRS-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 1" id="CRS-01">
                     <mxCell parent="course-main" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
                         <mxGeometry height="100" width="380" x="60" y="60" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="CRS-02&#xa;Удалить курс" requirement="CRS-02" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 2" id="CRS-02">
+                <object label="+CRS-02&#xa;Удалить курс" requirement="CRS-02" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 2" id="CRS-02">
                     <mxCell parent="course-main" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
                         <mxGeometry height="100" width="380" x="60" y="190" as="geometry"/>
                     </mxCell>
@@ -324,37 +324,37 @@
                         <mxGeometry height="100" width="380" x="60" y="580" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="2.2  Роли участников" id="course-roles">
+                <object label="+2.2  Роли участников" id="course-roles">
                     <mxCell parent="system" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
                         <mxGeometry height="700" width="500" x="660" y="60" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="ROL-01&#xa;Передать права&#xa;владельца курса" requirement="ROL-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.1" id="ROL-01">
+                <object label="+ROL-01&#xa;Передать права&#xa;владельца курса" requirement="ROL-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.1" id="ROL-01">
                     <mxCell parent="course-roles" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
                         <mxGeometry height="100" width="380" x="60" y="60" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="ROL-02&#xa;Назначить администратором&#xa;курса" requirement="ROL-02" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.2" id="ROL-02">
+                <object label="+ROL-02&#xa;Назначить администратором&#xa;курса" requirement="ROL-02" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.2" id="ROL-02">
                     <mxCell parent="course-roles" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
                         <mxGeometry height="100" width="380" x="60" y="190" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="ROL-03&#xa;Назначить редактором" requirement="ROL-03" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.3" id="ROL-03">
+                <object label="+ROL-03&#xa;Назначить редактором" requirement="ROL-03" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.3" id="ROL-03">
                     <mxCell parent="course-roles" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
                         <mxGeometry height="100" width="380" x="60" y="320" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="ROL-04&#xa;Назначить преподавателем" requirement="ROL-04" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.4" id="ROL-04">
+                <object label="+ROL-04&#xa;Назначить преподавателем" requirement="ROL-04" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.4" id="ROL-04">
                     <mxCell parent="course-roles" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
                         <mxGeometry height="100" width="380" x="60" y="450" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="ROL-05&#xa;Назначить учеником&#xa;(роль по умолчанию)" requirement="ROL-05" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.5" id="ROL-05">
+                <object label="+ROL-05&#xa;Назначить учеником&#xa;(роль по умолчанию)" requirement="ROL-05" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 9.5" id="ROL-05">
                     <mxCell parent="course-roles" style="ellipse;whiteSpace=wrap;html=0;fillColor=#EAF5EF;strokeColor=#4D8B6A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#243247;align=center;verticalAlign=middle;spacing=8;overflow=visible;" vertex="1">
                         <mxGeometry height="100" width="380" x="60" y="580" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="2.3  Предложения по улучшению" id="course-proposals">
+                <object label="+2.3  Предложения по улучшению" id="course-proposals">
                     <mxCell parent="system" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
                         <mxGeometry height="425" width="1120" x="40" y="800" as="geometry"/>
                     </mxCell>

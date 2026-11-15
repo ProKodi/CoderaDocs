@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="7" compressed="false">
     <diagram id="overview" name="00 — Общий вид">
-        <mxGraphModel dx="4848" dy="5160" grid="0" gridSize="10" guides="1" tooltips="0" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1530" background="light-dark(#ffffff, #121212)" backgroundImage="{&quot;src&quot;:&quot;data:page/id,ai&quot;}" math="0" shadow="1">
+        <mxGraphModel dx="4466" dy="7541" grid="0" gridSize="10" guides="1" tooltips="0" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1530" background="light-dark(#ffffff, #121212)" backgroundImage="{&quot;src&quot;:&quot;data:page/id,ai&quot;}" math="0" shadow="1">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -224,7 +224,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="users" name="01 — Работа с пользователями">
-        <mxGraphModel dx="5094" dy="5312" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1320" background="light-dark(#ffffff, #121212)" math="0" shadow="1">
+        <mxGraphModel dx="3567" dy="4753" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1320" background="light-dark(#ffffff, #121212)" math="0" shadow="1">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1573,7 +1573,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="courses" name="02 — Работа с курсами">
-        <mxGraphModel dx="4720" dy="7473" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1886" dy="5072" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -4268,7 +4268,7 @@
                 </mxCell>
                 <object label="Работа с курсами во внешней среде (CIS)" id="vZehoSPUt1lGc-eaNUtr-19">
                     <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#243247;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#243247;align=left;verticalAlign=top;spacingLeft=20;spacingTop=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
-                        <mxGeometry height="1040" width="1150" x="230" y="-1730" as="geometry"/>
+                        <mxGeometry height="1130" width="1150" x="230" y="-1730" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Работа c курсами (CIS_CW)" id="vZehoSPUt1lGc-eaNUtr-20">
@@ -4330,7 +4330,7 @@
                 </object>
                 <object label="Работа с платформой" id="1tJIw6-FxHWmsljzK6gX-30">
                     <mxCell parent="vZehoSPUt1lGc-eaNUtr-19" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
-                        <mxGeometry height="295" width="1090" x="40" y="710" as="geometry"/>
+                        <mxGeometry height="295" width="1090" x="40" y="790" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="CW_OC-01&#xa;Добавление яп" requirement="CRS-01" source="Project/Docs/3-Требования к системе.md → Функциональные требования" sourceItem="Курсы / 1" id="1tJIw6-FxHWmsljzK6gX-43">
@@ -4397,7 +4397,7 @@
                 </mxCell>
                 <object label="Данная система применима только для внешней среды&#xa;Внутри курса применять ее не допустимо" id="vZehoSPUt1lGc-eaNUtr-44">
                     <mxCell parent="1" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
-                        <mxGeometry height="106" width="410" x="600" y="-640" as="geometry"/>
+                        <mxGeometry height="106" width="410" x="600" y="-530" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Работа с курсами внутри курса (CIC)" id="1tMP4h9LUWrBDJNT8JtH-5">
@@ -10336,7 +10336,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="05 - Комуникация" id="VW0s-SPMzboRXT14-Y1w">
-        <mxGraphModel dx="1573" dy="3664" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2243" dy="5700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="5Iw5lIud_bPssIQrSZwZ-0"/>
                 <mxCell id="5Iw5lIud_bPssIQrSZwZ-1" parent="5Iw5lIud_bPssIQrSZwZ-0"/>
@@ -13195,7 +13195,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="Копия Копия 02 — Работа с курсами" id="5Z_xCCoBStHo-yS7ufUY">
-        <mxGraphModel dx="3933" dy="11800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="19776" dy="20481" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="6BP50niInPyc5FPkQFnu-0"/>
                 <mxCell id="6BP50niInPyc5FPkQFnu-1" parent="6BP50niInPyc5FPkQFnu-0"/>
