@@ -162,7 +162,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="users" name="+01 — Пользователи">
-        <mxGraphModel dx="1714" dy="3007" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1320" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1864" dy="3007" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1320" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -284,8 +284,8 @@
             </root>
         </mxGraphModel>
     </diagram>
-    <diagram id="courses" name="02 — Курсы, роли, предложения">
-        <mxGraphModel dx="1888" dy="3312" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+    <diagram id="courses" name="+02 — Курсы, роли, предложения">
+        <mxGraphModel dx="2054" dy="3312" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -294,7 +294,7 @@
                         <mxGeometry height="1270" width="1200" x="300" y="205" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="2.1  Курсы" id="course-main">
+                <object label="+2.1  Курсы" id="course-main">
                     <mxCell parent="system" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
                         <mxGeometry height="700" width="500" x="40" y="60" as="geometry"/>
                     </mxCell>
@@ -599,7 +599,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="learning" name="03 — УчМ, УчР и код">
-        <mxGraphModel dx="2135" dy="2285" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1707" dy="2753" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -608,7 +608,7 @@
                         <mxGeometry height="1270" width="1200" x="300" y="205" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="2.4  Учебные материалы (УчМ)" id="materials">
+                <object label="+2.4  Учебные материалы (УчМ)" id="materials">
                     <mxCell parent="system" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
                         <mxGeometry height="700" width="500" x="40" y="60" as="geometry"/>
                     </mxCell>
@@ -633,7 +633,7 @@
                         <mxGeometry height="100" width="380" x="60" y="540" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="2.5  Учебные работы (УчР)" id="works">
+                <object label="+2.5  Учебные работы (УчР)" id="works">
                     <mxCell parent="system" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
                         <mxGeometry height="700" width="500" x="660" y="60" as="geometry"/>
                     </mxCell>
@@ -663,7 +663,7 @@
                         <mxGeometry height="100" width="380" x="60" y="580" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="2.6  Работа с кодом" id="code">
+                <object label="+2.6  Работа с кодом" id="code">
                     <mxCell parent="system" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#EAF5EF;fillOpacity=30;strokeColor=#4D8B6A;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
                         <mxGeometry height="425" width="1120" x="40" y="800" as="geometry"/>
                     </mxCell>
@@ -893,7 +893,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="chat" name="04 — Чат">
-        <mxGraphModel dx="2312" dy="2285" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1360" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1707" dy="2753" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1360" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -902,7 +902,7 @@
                         <mxGeometry height="830" width="1200" x="300" y="210" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Сообщения, опросы и история коммуникации" id="chat-functions">
+                <object label="+Сообщения, опросы и история коммуникации" id="chat-functions">
                     <mxCell parent="system" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#FFF2E5;fillOpacity=30;strokeColor=#B58042;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
                         <mxGeometry height="710" width="1120" x="40" y="65" as="geometry"/>
                     </mxCell>
@@ -1063,7 +1063,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="localization" name="05 — Локализация">
-        <mxGraphModel dx="2135" dy="2285" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1300" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1707" dy="2753" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1300" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1072,7 +1072,7 @@
                         <mxGeometry height="820" width="900" x="420" y="210" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Области локализации" id="localization-scopes">
+                <object label="+Области локализации" id="localization-scopes">
                     <mxCell parent="system" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#E7F5F6;fillOpacity=30;strokeColor=#40848B;strokeWidth=1;fontColor=#243247;fontFamily=Arial;fontSize=17;fontStyle=1;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;container=1;collapsible=0;recursiveResize=0;" vertex="1">
                         <mxGeometry height="710" width="810" x="45" y="65" as="geometry"/>
                     </mxCell>
@@ -1163,7 +1163,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="ai" name="06 — ИИ">
-        <mxGraphModel dx="2135" dy="2285" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1300" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1707" dy="2753" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1300" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
