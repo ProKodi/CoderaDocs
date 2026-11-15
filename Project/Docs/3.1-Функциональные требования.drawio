@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="7" compressed="false">
     <diagram id="overview" name="00 — Общий вид">
-        <mxGraphModel dx="10936" dy="7324" grid="0" gridSize="10" guides="1" tooltips="0" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1530" background="light-dark(#ffffff, #121212)" backgroundImage="{&quot;src&quot;:&quot;data:page/id,ai&quot;}" math="0" shadow="1">
+        <mxGraphModel dx="2516" dy="3810" grid="0" gridSize="10" guides="1" tooltips="0" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1530" background="light-dark(#ffffff, #121212)" backgroundImage="{&quot;src&quot;:&quot;data:page/id,ai&quot;}" math="0" shadow="1">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -224,7 +224,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="users" name="01 — Работа с пользователями">
-        <mxGraphModel dx="4321" dy="5746" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1320" background="light-dark(#ffffff, #121212)" math="0" shadow="1">
+        <mxGraphModel dx="7064" dy="10161" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1800" pageHeight="1320" background="light-dark(#ffffff, #121212)" math="0" shadow="1">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1573,7 +1573,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="courses" name="02 — Работа с курсами">
-        <mxGraphModel dx="13908" dy="10900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3545" dy="7473" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1621,7 +1621,7 @@
                 <mxCell id="1tMP4h9LUWrBDJNT8JtH-27" edge="1" parent="vZehoSPUt1lGc-eaNUtr-20" source="1tMP4h9LUWrBDJNT8JtH-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1tMP4h9LUWrBDJNT8JtH-3">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <object label="Пользователь в паоиске может найти только публичные курсы, админ - любые&#xa;Поис возможен по названию и по тегам" id="1tMP4h9LUWrBDJNT8JtH-26">
+                <object label="Пользователь в поиске может найти только публичные курсы, админ - любые&#xa;Поис возможен по названию и по тегам" id="1tMP4h9LUWrBDJNT8JtH-26">
                     <mxCell parent="vZehoSPUt1lGc-eaNUtr-20" style="shape=note;size=18;whiteSpace=wrap;html=0;fillColor=#FFFBEF;strokeColor=#D4BD7A;fontColor=#243247;fontFamily=Arial;fontSize=14;align=left;verticalAlign=middle;spacing=14;" vertex="1">
                         <mxGeometry height="70" width="450" x="480" y="375" as="geometry"/>
                     </mxCell>
@@ -1933,7 +1933,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="03 - УчМ" id="HMI_uPNsUadkPmVs3Fbc">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1418" dy="4045" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="Z9XgP-lG8yFBpYXJAndZ-0"/>
                 <mxCell id="Z9XgP-lG8yFBpYXJAndZ-1" parent="Z9XgP-lG8yFBpYXJAndZ-0"/>
@@ -2090,7 +2090,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="04 - УчР" id="bamWODE0ByxnRv33tRZS">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1649" dy="4417" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="ZT47AiufCAVuJFxE_ixY-0"/>
                 <mxCell id="ZT47AiufCAVuJFxE_ixY-1" parent="ZT47AiufCAVuJFxE_ixY-0"/>
@@ -2316,7 +2316,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="05 - Комуникация" id="VW0s-SPMzboRXT14-Y1w">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1842" dy="4728" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="5Iw5lIud_bPssIQrSZwZ-0"/>
                 <mxCell id="5Iw5lIud_bPssIQrSZwZ-1" parent="5Iw5lIud_bPssIQrSZwZ-0"/>
