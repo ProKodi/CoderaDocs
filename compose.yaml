@@ -1,0 +1,11 @@
+name: codera
+
+include:
+  - path: ./CoderaDB/compose.yaml
+    env_file: ./CoderaDB/.env
+
+
+#  - ./CoderaAPI/compose.yaml
+#  - ./CoderaTester/compose.yaml
+#  - ./CoderaAI/compose.yaml
+#  - ./Nginx/compose.yaml
